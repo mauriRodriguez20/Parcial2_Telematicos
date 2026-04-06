@@ -1,0 +1,8 @@
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH administracion
+50000:50010/tcp            ALLOW IN    Anywhere                   # FTPS puertos pasivos canal de datos
+21/tcp                     ALLOW IN    Anywhere                   # FTPS canal de control
+22/tcp (v6)                ALLOW IN    Anywhere (v6)              # SSH administracion
+50000:50010/tcp (v6)       ALLOW IN    Anywhere (v6)              # FTPS puertos pasivos canal de datos
+21/tcp (v6)                ALLOW IN    Anywhere (v6)              # FTPS canal de control
